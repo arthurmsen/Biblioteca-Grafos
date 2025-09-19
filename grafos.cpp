@@ -991,7 +991,5 @@ void imprime_fluxo(string arquivo_saida){
 }
 
 int main(){
-    constroi_grafo_peso(1, "grafo_lista.txt", 1);
-    fluxo_maximo(6,7);
-    imprime_fluxo("grafo_fluxo.txt");
+   return 0;
 }
